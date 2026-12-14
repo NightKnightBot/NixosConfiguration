@@ -7,6 +7,7 @@
       alacritty
       archive
       auto-cpufreq
+      clipboard
       dunst
       fastfetch
       firefox
@@ -17,12 +18,12 @@
       i3
       media
       music
-      # mysql
+      mysql
       nh
       nix-ld
       nvim
       other-applications
-      # picom
+      picom
       polybar
       programming
       rofi

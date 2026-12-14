@@ -4,6 +4,7 @@
 (
     cache_dir: Some("/tmp/rmpc/cache"),
     password: None,
+    theme: "catppuccin_mocha",
     volume_step: 5,
     max_fps: 30,
     scrolloff: 0,
@@ -13,8 +14,8 @@
     select_current_song_on_change: false,
     browser_column_widths: [20, 38, 42],
     album_art: (
-        method: None,
-        max_size_px: (width: 800, height: 800),
+        method: Auto,
+        max_size_px: (width: 900, height: 900),
         disabled_protocols: ["http://", "https://"],
         vertical_align: Top,
         horizontal_align: Center,
