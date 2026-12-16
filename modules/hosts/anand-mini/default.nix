@@ -16,6 +16,7 @@
       gtk
       helium
       i3
+      imv
       media
       music
       mysql
@@ -28,6 +29,7 @@
       programming
       rofi
       screenshotx11
+      spelunky
       # sxhkd
       thunar
       zathura
