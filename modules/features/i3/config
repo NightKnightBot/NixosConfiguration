@@ -91,6 +91,10 @@ bindsym $mod+Shift+c reload
 bindsym $mod+Shift+r restart
 bindsym $mod+Shift+q exit
 
+for_window [class="copyq"] floating enable
+for_window [class="copyq"] resize set 600 400
+for_window [class="copyq"] move position center
+
 set $mod Mod4
 
 bindsym $mod+r mode "resize"

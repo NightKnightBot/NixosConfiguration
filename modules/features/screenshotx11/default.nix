@@ -8,7 +8,6 @@
         pkgs.maim
         pkgs.xclip
         pkgs.rofi
-        pkgs.libnotify
       ];
     }
   );

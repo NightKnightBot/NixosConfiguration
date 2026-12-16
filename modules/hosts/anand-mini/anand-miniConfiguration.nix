@@ -42,7 +42,7 @@
     };
 
     imports = [
-      ./_hardware-configuration.nix
+      ../../system/_hardware-configuration.nix
     ];
 
     documentation.dev.enable = true;

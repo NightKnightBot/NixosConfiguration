@@ -9,7 +9,10 @@
     import-tree.url = "github:vic/import-tree";
 
     # Nix wrapper module
-    wrappers.url = "github:nix-community/nix-wrapper-modules";
+    wrappers = {
+      url = "github:nix-community/nix-wrapper-modules";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
     helium = {
       url = "github:schembriaiden/helium-browser-nix-flake";
