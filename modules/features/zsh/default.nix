@@ -46,7 +46,6 @@
           (( UID )) && color=blue
 
           title=
-          # Emacs term mode doesn't support the xterm title escape
           [[ -z $INSIDE_EMACS ]] && title=$'%{\e]0;%~\a%}'
           [[ $TERM == xterm ]] && title=$'%{\e]2;:%~\a%}'"$title"
 
@@ -59,6 +58,8 @@
         SAVEHIST=10000
         setopt HIST_IGNORE_DUPS HIST_IGNORE_SPACE
         HISTORY_IGNORE="(ls|eza|z|cd)"
+
+        autoload -Uz compinit && compinit
       '';
     };
   };

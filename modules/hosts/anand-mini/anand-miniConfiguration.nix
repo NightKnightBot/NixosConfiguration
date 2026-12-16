@@ -4,6 +4,7 @@
       localBinInPath = true;
       systemPackages = with pkgs; [
         xrandr
+        arandr
         xss-lock
         brightnessctl
         vim
