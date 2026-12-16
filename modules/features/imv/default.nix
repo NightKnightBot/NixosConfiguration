@@ -15,6 +15,7 @@
         settings = {
           options.background = "000000";
           aliases.x = "close";
+          binds."<Ctrl+r>" = "rotate by 90";
         };
       };
     };
