@@ -28,7 +28,7 @@
           "-c" = pkgs.writeText "config" (
             builtins.replaceStrings
               [ "./wallpaper.png" "./lockscreen.png" ]
-              [ "${./win7wallpaper.png}" "${./lockscreen.png}" ]
+              [ "${./wallpaper.png}" "${./lockscreen.png}" ]
               (builtins.readFile ./config)
           );
         };

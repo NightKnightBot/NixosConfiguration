@@ -38,7 +38,6 @@
       zshrc.content = ''
         eval "$(zoxide init zsh)"
         eval "$(fzf --zsh)"
-        eval "$(devenv hook bash -- --no-reload)"
         export MANPAGER="nvim +Man!"
 
         if [[ $TERM != dumb || -n $INSIDE_EMACS ]]; then
@@ -60,6 +59,7 @@
         HISTORY_IGNORE="(ls|eza|z|cd)"
 
         autoload -Uz compinit && compinit
+        eval "$(devenv hook bash -- --no-reload)"
       '';
     };
   };
