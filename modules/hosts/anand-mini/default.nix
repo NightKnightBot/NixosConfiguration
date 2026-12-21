@@ -11,12 +11,14 @@
       dunst
       fastfetch
       firefox
+      foot
       git
       gnupg
       gtk
       helium
       i3
       imv
+      mango
       media
       music
       mysql
@@ -28,10 +30,11 @@
       polybar
       programming
       rofi
-      screenshotx11
+      screenshot
       spelunky
       # sxhkd
       thunar
+      waybar
       zathura
       zsh
     ];

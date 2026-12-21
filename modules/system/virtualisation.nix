@@ -1,7 +1,7 @@
 { ... }: {
   flake.nixosModules.virtualisation = { pkgs, ... }: {
     virtualisation = {
-      libvirtd.enable = true;
+      libvirtd.enable = false;
       docker = {
         enable = true;
         enableOnBoot = true;

@@ -10,7 +10,7 @@
         fonts
         xserver
         audio
-        # virtualisation
+        virtualisation
         ly
         libinput
       ];
