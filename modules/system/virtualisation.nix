@@ -1,5 +1,5 @@
 { ... }: {
-  flake.nixosModules.virtualisation = { pkgs, ... }: {
+  flake.nixosModules.virtualisation = { pkgs, lib, ... }: {
     virtualisation = {
       libvirtd.enable = false;
       docker = {
@@ -7,5 +7,7 @@
         enableOnBoot = true;
       };
     };
+
+    systemd.services.docker.wantedBy = lib.mkForce [ ];
   };
 }

@@ -1,5 +1,5 @@
 { ... }: {
-  flake.nixosModules.mysql = { pkgs, ... }: {
+  flake.nixosModules.mysql = { pkgs, lib, ... }: {
     environment.systemPackages = [ pkgs.sqlcmd ];
     services.mysql = {
       enable = true;
@@ -13,5 +13,7 @@
         }
       ];
     };
+
+    systemd.services.mysql.wantedBy = lib.mkForce [ ];
   };
 }

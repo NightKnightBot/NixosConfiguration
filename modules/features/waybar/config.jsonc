@@ -3,7 +3,7 @@
   "position": "bottom",
   "spacing": 0,
 
-  "modules-left": ["ext/workspaces", "dwl/window#layout", "dwl/window"],
+  "modules-left": ["ext/workspaces", "mango/layout", "mango/window"],
   "modules-center": ["clock", "mpris"],
   "modules-right": [ "cpu", "memory", "battery", "tray"],
 

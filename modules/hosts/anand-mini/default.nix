@@ -12,6 +12,7 @@
       fastfetch
       firefox
       foot
+      games
       git
       gnupg
       gtk
@@ -31,7 +32,6 @@
       programming
       rofi
       screenshot
-      spelunky
       # sxhkd
       thunar
       waybar
