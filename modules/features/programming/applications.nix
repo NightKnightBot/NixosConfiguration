@@ -3,8 +3,7 @@
     environment.systemPackages = with pkgs; [
       mdterm
       vscode
-      tmux
-      # jujutsu
+      jujutsu
       bruno
       cloc
       lazysql

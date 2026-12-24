@@ -59,7 +59,7 @@
         HISTORY_IGNORE="(ls|eza|z|cd)"
 
         autoload -Uz compinit && compinit
-        eval "$(devenv hook bash -- --no-reload)"
+        eval "$(devenv hook zsh -- --no-reload)"
       '';
     };
   };
