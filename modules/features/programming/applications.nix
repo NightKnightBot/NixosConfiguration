@@ -7,6 +7,7 @@
       bruno
       cloc
       lazysql
+      dbeaver-bin
       lazygit
       clang-tools
       (pkgs.devenv.override {
