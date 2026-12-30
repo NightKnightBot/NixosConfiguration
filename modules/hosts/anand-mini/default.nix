@@ -34,6 +34,7 @@
       screenshot
       # sxhkd
       thunar
+      tmux
       waybar
       zathura
       zsh

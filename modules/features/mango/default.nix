@@ -44,6 +44,7 @@
         dunst &
         upower-notify &
         waybar &
+        foot --server &
       '';
       sourcedFiles = [ ./config.conf ];
     };

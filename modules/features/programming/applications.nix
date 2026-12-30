@@ -9,7 +9,11 @@
       lazysql
       lazygit
       clang-tools
-      devenv
+      (pkgs.devenv.override {
+        nixVersions = pkgs.nixVersions // {
+          nixComponents_git = pkgs.nixVersions.nixComponents_2_35;
+        };
+      })
       gnumake
       cmake
       lldb

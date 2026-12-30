@@ -7,3 +7,7 @@ build:
 
 run:
 	./result/bin/run-anand-mini-vm 
+help:
+	@echo "make: Builds and runs the configuration as a virtual machine"
+	@echo "build: Builds the configuration as a virtual machine"
+	@echo "run: Runs the virtual machine"
